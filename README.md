@@ -2,6 +2,8 @@
 
 A multi-persona LLM critique system with judge-based evaluation. Four engineered critic personas read a piece of creative writing and respond in distinct critical voices; an LLM judge scores each critique against a locked rubric; a synthesis judge surfaces where the critics converged and productively diverged. Built to test whether AI can give a writer the polyphony of a real workshop rather than one averaged voice.
 
+Instructions for running locally below or try it live: https://huggingface.co/spaces/mallorycb/the-writers-workshop
+
 ---
 
 ## Updates since the report (July 2026)
